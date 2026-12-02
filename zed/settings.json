@@ -30,6 +30,8 @@
   "agent": {
     "dock": "right",
     "thinking_display": "always_collapsed",
+    "expand_terminal_card": false,
+    "expand_edit_card": false,
   },
   "project_panel": {
     "hide_root": false,

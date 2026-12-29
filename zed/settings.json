@@ -32,6 +32,10 @@
     "thinking_display": "always_collapsed",
     "expand_terminal_card": false,
     "expand_edit_card": false,
+    "limit_content_width": false,
+    "threads_sidebar": {
+      "position": "right",
+    },
   },
   "project_panel": {
     "hide_root": false,
